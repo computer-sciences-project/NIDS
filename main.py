@@ -1,7 +1,5 @@
 import tkinter as tk
 from gui.app import NIDSGUI
-#nitya
-#neel
 
 def main():
     root = tk.Tk()
