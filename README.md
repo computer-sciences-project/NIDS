@@ -2,6 +2,10 @@
 
 This project is separated module-wise to make testing and debugging easier.
 
+## System requirment
+
+Ncap is one of the network monitoring driver of the system.
+
 ## Install
 
 ```bash
